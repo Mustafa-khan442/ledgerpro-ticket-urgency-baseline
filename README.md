@@ -23,3 +23,9 @@ The baseline rule predicts High if the ticket text contains "missing" or "locked
 
 ## Project Status
 Repository setup completed.
+## How to Run
+
+First, generate the tickets:
+
+```bash
+python generate_tickets.py
