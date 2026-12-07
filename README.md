@@ -15,12 +15,7 @@ ticket urgency using keyword-based rules.
 - Urgency
 
 ## Baseline Method
-The system checks ticket subjects and bodies for keywords
-such as "salary missing", "locked", and "deadline".
-
-If an urgent keyword is found, it predicts High urgency.
-Otherwise, it predicts Low urgency.
-
+The baseline rule predicts High if the ticket text contains "missing" or "locked". Otherwise, it predicts Low.
 ## Tools
 - Python
 - Pandas
