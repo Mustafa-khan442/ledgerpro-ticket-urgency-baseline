@@ -18,6 +18,9 @@ ticket urgency using keyword-based rules.
 ## Baseline Rule
 
 The baseline rule predicts High if the ticket text contains "missing" or "locked". Otherwise, it predicts Low.
+The baseline achieved approximately 73% recall on High tickets, meaning it correctly identified 27 out of 37 actual High tickets.
+
+It missed 10 High tickets because some High ticket templates do not contain the words "missing" or "locked".
 
 ## Tools
 - Python
