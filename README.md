@@ -23,10 +23,6 @@ The baseline rule predicts High if the ticket text contains "missing" or "locked
 
 ## Project Status
 Repository setup completed.
-## How to Run
-
-
-## How to Run
 
 
 ## How to Run
