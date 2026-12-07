@@ -25,7 +25,21 @@ The baseline rule predicts High if the ticket text contains "missing" or "locked
 Repository setup completed.
 ## How to Run
 
+
+## How to Run
+
+
+## How to Run
+
 First, generate the tickets:
 
 ```bash
 python generate_tickets.py
+```
+
+Then, train the baseline model:
+
+```bash
+python train_model.py
+```
+
