@@ -14,8 +14,11 @@ ticket urgency using keyword-based rules.
 - Category
 - Urgency
 
-## Baseline Method
+
+## Baseline Rule
+
 The baseline rule predicts High if the ticket text contains "missing" or "locked". Otherwise, it predicts Low.
+
 ## Tools
 - Python
 - Pandas
